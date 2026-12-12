@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "12000.42",
+          "date": "2026-12-12T20:40:30Z",
+          "localizedDescription": "feat(sync): let iOS use the Desktop Google client for Drive sync (custom-ios@9b28124)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-42/open-client.ipa",
+          "size": 15871562,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "12000.41",
           "date": "2026-12-12T15:23:04Z",
           "localizedDescription": "ci(ios): build sideload releases from custom-ios only (custom-ios@6415309)",
