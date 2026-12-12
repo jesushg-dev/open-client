@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "12000.44",
+          "date": "2026-12-12T22:40:37Z",
+          "localizedDescription": "feat(map): improve profile locating and open external maps (custom-ios@bdf437f)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-44/open-client.ipa",
+          "size": 15870850,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "12000.43",
           "date": "2026-12-12T21:55:28Z",
           "localizedDescription": "feat(contrib): alert from the relay when favorites come online or go Right Now (custom-ios@d769180)",
