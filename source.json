@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "12000.43",
+          "date": "2026-12-12T21:55:28Z",
+          "localizedDescription": "feat(contrib): alert from the relay when favorites come online or go Right Now (custom-ios@d769180)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-43/open-client.ipa",
+          "size": 15872028,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "12000.42",
           "date": "2026-12-12T20:40:30Z",
           "localizedDescription": "feat(sync): let iOS use the Desktop Google client for Drive sync (custom-ios@9b28124)",
