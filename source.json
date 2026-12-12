@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "12000.45",
+          "date": "2026-12-12T23:34:12Z",
+          "localizedDescription": "feat(map): enhance initial placement logic and map link generation based on platform (custom-ios@c0336eb)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-45/open-client.ipa",
+          "size": 15871167,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "12000.44",
           "date": "2026-12-12T22:40:37Z",
           "localizedDescription": "feat(map): improve profile locating and open external maps (custom-ios@bdf437f)",
