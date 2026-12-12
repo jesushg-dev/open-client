@@ -1,0 +1,34 @@
+{
+  "name": "Open Client",
+  "identifier": "org.opengrind.app.open-client-source",
+  "sourceURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/source.json",
+  "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
+  "apps": [
+    {
+      "name": "Open Client",
+      "bundleIdentifier": "org.opengrind.app",
+      "developerName": "Open Client",
+      "localizedDescription": "Personal build.",
+      "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "Open Grind uses your location to show nearby profiles on the Grid and, when you choose, to share it in a chat.",
+          "NSMicrophoneUsageDescription": "Open Grind uses your microphone to record voice messages you send in a chat."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "12000.39",
+          "date": "2026-12-12T09:37:45Z",
+          "localizedDescription": "ci(ios): skip the official release checks in personal sideload builds (custom-ios-merge@867e656)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-39/open-client.ipa",
+          "size": 15828518,
+          "minOSVersion": "16.4"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
