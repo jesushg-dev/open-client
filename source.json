@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "12000.40",
+          "date": "2026-12-12T14:58:09Z",
+          "localizedDescription": "fix(albums): track album owners and keep saved albums in Drive (custom-ios-merge@62bf801)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-40/open-client.ipa",
+          "size": 15866598,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "12000.39",
           "date": "2026-12-12T09:37:45Z",
           "localizedDescription": "ci(ios): skip the official release checks in personal sideload builds (custom-ios-merge@867e656)",
