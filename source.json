@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "12000.46",
+          "date": "2026-12-13T18:46:45Z",
+          "localizedDescription": "fix(profile): skip the blocked profile's chat when going back after a block (custom-ios@5cf31a0)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-46/open-client.ipa",
+          "size": 15953106,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "12000.45",
           "date": "2026-12-12T23:34:12Z",
           "localizedDescription": "feat(map): enhance initial placement logic and map link generation based on platform (custom-ios@c0336eb)",
