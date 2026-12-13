@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "12000.48",
+          "date": "2026-12-13T22:42:54Z",
+          "localizedDescription": "fix: settle a replaced native menu and keep sent taps from failing (custom-ios@16b11ed)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-48/open-client.ipa",
+          "size": 15951405,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "12000.47",
           "date": "2026-12-13T19:09:45Z",
           "localizedDescription": "ci(windows): skip the official release checks in personal installer builds (custom-ios@629dd1d)",
