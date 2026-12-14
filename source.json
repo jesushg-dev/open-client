@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "12000.53",
+          "date": "2026-12-14T18:48:48Z",
+          "localizedDescription": "fix(chat): pace iOS history loads and avoid replaying interrupted pagination (custom-ios@1b84c96)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-53/open-client.ipa",
+          "size": 16867458,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "12000.51",
           "date": "2026-12-14T14:51:49Z",
           "localizedDescription": "perf(chat): show the shared destination while GPS and directions load (custom-ios@49b07eb)",
@@ -97,15 +106,6 @@
           "localizedDescription": "feat(contrib): alert from the relay when favorites come online or go Right Now (custom-ios@d769180)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-43/open-client.ipa",
           "size": 15872028,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "12000.42",
-          "date": "2026-12-12T20:40:30Z",
-          "localizedDescription": "feat(sync): let iOS use the Desktop Google client for Drive sync (custom-ios@9b28124)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-42/open-client.ipa",
-          "size": 15871562,
           "minOSVersion": "16.4"
         }
       ]
