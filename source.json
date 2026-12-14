@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "12000.51",
+          "date": "2026-12-14T14:51:49Z",
+          "localizedDescription": "perf(chat): show the shared destination while GPS and directions load (custom-ios@49b07eb)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-51/open-client.ipa",
+          "size": 16868399,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "12000.50",
           "date": "2026-12-14T13:10:24Z",
           "localizedDescription": "feat(chat): automatically preview visible shared locations and reuse recent routes (custom-ios@33f7cbc)",
@@ -97,15 +106,6 @@
           "localizedDescription": "feat(sync): let iOS use the Desktop Google client for Drive sync (custom-ios@9b28124)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-42/open-client.ipa",
           "size": 15871562,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "12000.41",
-          "date": "2026-12-12T15:23:04Z",
-          "localizedDescription": "ci(ios): build sideload releases from custom-ios only (custom-ios@6415309)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-41/open-client.ipa",
-          "size": 15866600,
           "minOSVersion": "16.4"
         }
       ]
