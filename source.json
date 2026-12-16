@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "13000.58",
+          "date": "2026-12-16T04:10:57Z",
+          "localizedDescription": "feat(albums): group the albums of one person under a single card (custom-ios@0977ab1)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-58/open-client.ipa",
+          "size": 16945757,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "13000.57",
           "date": "2026-12-15T19:51:11Z",
           "localizedDescription": "Merge upstream/main into custom-ios (custom-ios@0d3400d)",
@@ -97,15 +106,6 @@
           "localizedDescription": "fix(profile): skip the blocked profile's chat when going back after a block (custom-ios@5cf31a0)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-46/open-client.ipa",
           "size": 15953106,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "12000.45",
-          "date": "2026-12-12T23:34:12Z",
-          "localizedDescription": "feat(map): enhance initial placement logic and map link generation based on platform (custom-ios@c0336eb)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-45/open-client.ipa",
-          "size": 15871167,
           "minOSVersion": "16.4"
         }
       ]
