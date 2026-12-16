@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "13000.62",
+          "date": "2026-12-16T17:14:15Z",
+          "localizedDescription": "feat(chat): support temporary location move to message distant profiles (custom-ios@b672d6b)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-62/open-client.ipa",
+          "size": 16947936,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "13000.61",
           "date": "2026-12-16T05:20:29Z",
           "localizedDescription": "fix(chat): share Priority and Set Aside labels set before syncing existed (custom-ios@e9cfeb0)",
@@ -97,15 +106,6 @@
           "localizedDescription": "feat(chat): automatically preview visible shared locations and reuse recent routes (custom-ios@33f7cbc)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-50/open-client.ipa",
           "size": 16868111,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "12000.49",
-          "date": "2026-12-14T12:34:23Z",
-          "localizedDescription": "feat: add optional vector maps, local diagnostics and inbox improvements (custom-ios@026a43f)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-49/open-client.ipa",
-          "size": 16864064,
           "minOSVersion": "16.4"
         }
       ]
