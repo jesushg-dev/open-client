@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "13000.60",
+          "date": "2026-12-16T05:11:05Z",
+          "localizedDescription": "fix(chat): restore shared location previews with a fallback map (custom-ios@0ac3a0b)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-60/open-client.ipa",
+          "size": 16949689,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "13000.59",
           "date": "2026-12-16T04:54:49Z",
           "localizedDescription": "feat(browse): show a favorite kept in Priority as one sparkle chip on grid cards (custom-ios@b07249e)",
@@ -97,15 +106,6 @@
           "localizedDescription": "fix: settle a replaced native menu and keep sent taps from failing (custom-ios@16b11ed)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-48/open-client.ipa",
           "size": 15951405,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "12000.47",
-          "date": "2026-12-13T19:09:45Z",
-          "localizedDescription": "ci(windows): skip the official release checks in personal installer builds (custom-ios@629dd1d)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-47/open-client.ipa",
-          "size": 15953106,
           "minOSVersion": "16.4"
         }
       ]
