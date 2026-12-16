@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "13000.61",
+          "date": "2026-12-16T05:20:29Z",
+          "localizedDescription": "fix(chat): share Priority and Set Aside labels set before syncing existed (custom-ios@e9cfeb0)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-61/open-client.ipa",
+          "size": 16949910,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "13000.60",
           "date": "2026-12-16T05:11:05Z",
           "localizedDescription": "fix(chat): restore shared location previews with a fallback map (custom-ios@0ac3a0b)",
@@ -97,15 +106,6 @@
           "localizedDescription": "feat: add optional vector maps, local diagnostics and inbox improvements (custom-ios@026a43f)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-49/open-client.ipa",
           "size": 16864064,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "12000.48",
-          "date": "2026-12-13T22:42:54Z",
-          "localizedDescription": "fix: settle a replaced native menu and keep sent taps from failing (custom-ios@16b11ed)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-48/open-client.ipa",
-          "size": 15951405,
           "minOSVersion": "16.4"
         }
       ]
