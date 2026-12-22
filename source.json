@@ -126,6 +126,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "8",
+          "date": "2026-12-22T16:48:26Z",
+          "localizedDescription": "Walk through the native 3D house and make it easy to move around (5636532)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-8/MiCasa.ipa",
+          "size": 14963823,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "7",
           "date": "2026-12-22T15:53:19Z",
           "localizedDescription": "Add a native 3D house viewer with flutter_scene (332936e)",
