@@ -126,6 +126,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "9",
+          "date": "2026-12-22T23:36:51Z",
+          "localizedDescription": "Add a low battery alarm, battery history, solar and billing (c0bd435)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-9/MiCasa.ipa",
+          "size": 15425442,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "8",
           "date": "2026-12-22T16:48:26Z",
           "localizedDescription": "Walk through the native 3D house and make it easy to move around (5636532)",
