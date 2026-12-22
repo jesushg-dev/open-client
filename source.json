@@ -126,6 +126,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "4",
+          "date": "2026-12-22T14:06:24Z",
+          "localizedDescription": "Use liquid_glass_widgets for the tab bar and top buttons (4d8b76e)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-4/MiCasa.ipa",
+          "size": 9784941,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "3",
           "date": "2026-12-22T12:22:57Z",
           "localizedDescription": "Publish Mi Casa to the shared open-client AltStore source (fb29002)",
