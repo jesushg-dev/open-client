@@ -126,6 +126,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "7",
+          "date": "2026-12-22T15:53:19Z",
+          "localizedDescription": "Add a native 3D house viewer with flutter_scene (332936e)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-7/MiCasa.ipa",
+          "size": 14932332,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "6",
           "date": "2026-12-22T14:37:37Z",
           "localizedDescription": "Fix the list gap and the covered device detail on phones (8557d31)",
