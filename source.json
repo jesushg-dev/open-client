@@ -2,6 +2,7 @@
   "name": "Open Client",
   "identifier": "org.opengrind.app.open-client-source",
   "sourceURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/source.json",
+  "news": [],
   "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
   "apps": [
     {
@@ -109,7 +110,30 @@
           "minOSVersion": "16.4"
         }
       ]
+    },
+    {
+      "name": "Mi Casa",
+      "bundleIdentifier": "com.smarthome.smartHomeClient",
+      "developerName": "Mi Casa",
+      "localizedDescription": "Personal build.",
+      "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/micasa-icon.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Mi Casa usa Bluetooth para leer el estado de tu batería."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "3",
+          "date": "2026-12-22T12:22:57Z",
+          "localizedDescription": "Publish Mi Casa to the shared open-client AltStore source (fb29002)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-3/MiCasa.ipa",
+          "size": 9476293,
+          "minOSVersion": "15.0"
+        }
+      ]
     }
-  ],
-  "news": []
+  ]
 }
