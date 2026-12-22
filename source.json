@@ -126,6 +126,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "5",
+          "date": "2026-12-22T14:19:23Z",
+          "localizedDescription": "Move switches, segmented control, sliders and sidebar to liquid glass (5f99349)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-5/MiCasa.ipa",
+          "size": 9790699,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "4",
           "date": "2026-12-22T14:06:24Z",
           "localizedDescription": "Use liquid_glass_widgets for the tab bar and top buttons (4d8b76e)",
