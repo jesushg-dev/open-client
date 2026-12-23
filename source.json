@@ -126,6 +126,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "11",
+          "date": "2026-12-23T05:07:22Z",
+          "localizedDescription": "Show the solar panels as a house under the current sky (667464f)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-11/MiCasa.ipa",
+          "size": 15507561,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "10",
           "date": "2026-12-23T04:37:34Z",
           "localizedDescription": "Ask for a home member's session and sign in to eWeLink from the app (9fd0165)",
