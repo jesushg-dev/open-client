@@ -126,6 +126,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "10",
+          "date": "2026-12-23T04:37:34Z",
+          "localizedDescription": "Ask for a home member's session and sign in to eWeLink from the app (9fd0165)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-10/MiCasa.ipa",
+          "size": 15461643,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "9",
           "date": "2026-12-22T23:36:51Z",
           "localizedDescription": "Add a low battery alarm, battery history, solar and billing (c0bd435)",
