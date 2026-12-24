@@ -2,8 +2,8 @@
   "name": "Open Client",
   "identifier": "org.opengrind.app.open-client-source",
   "sourceURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/source.json",
-  "news": [],
   "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
+  "news": [],
   "apps": [
     {
       "name": "Open Client",
@@ -19,6 +19,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "13000.103",
+          "date": "2026-12-24T09:22:21Z",
+          "localizedDescription": "feat: archive relay albums and show favorite avatars (custom-ios@cbfbe8f)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-103/open-client.ipa",
+          "size": 16982619,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "13000.102",
@@ -98,15 +107,6 @@
           "localizedDescription": "fix(chat): pace iOS history loads and avoid replaying interrupted pagination (custom-ios@1b84c96)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-53/open-client.ipa",
           "size": 16867458,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "12000.51",
-          "date": "2026-12-14T14:51:49Z",
-          "localizedDescription": "perf(chat): show the shared destination while GPS and directions load (custom-ios@49b07eb)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-51/open-client.ipa",
-          "size": 16868399,
           "minOSVersion": "16.4"
         }
       ]
