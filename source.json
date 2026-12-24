@@ -126,6 +126,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "14",
+          "date": "2026-12-24T13:22:58Z",
+          "localizedDescription": "Rework the devices and share the appliances with the household (e382f71)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-14/MiCasa.ipa",
+          "size": 16031519,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "13",
           "date": "2026-12-24T12:29:24Z",
           "localizedDescription": "Take invoices, readings and equipment out of the energy code (7b37932)",
