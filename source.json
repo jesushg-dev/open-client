@@ -2,8 +2,8 @@
   "name": "Open Client",
   "identifier": "org.opengrind.app.open-client-source",
   "sourceURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/source.json",
-  "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
   "news": [],
+  "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
   "apps": [
     {
       "name": "Open Client",
@@ -124,6 +124,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "12",
+          "date": "2026-12-24T09:24:42Z",
+          "localizedDescription": "Build and edit the 3D house from the app (b78c029)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-12/MiCasa.ipa",
+          "size": 15712413,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "11",
