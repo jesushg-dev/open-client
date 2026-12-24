@@ -120,10 +120,22 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "Mi Casa usa Bluetooth para leer el estado de tu batería."
+          "NSBluetoothAlwaysUsageDescription": "Mi Casa usa Bluetooth para leer el estado de tu batería.",
+          "NSPhotoLibraryAddUsageDescription": "Mi Casa guarda en tus fotos las imágenes y los videos que tomas de tus cámaras.",
+          "NSMicrophoneUsageDescription": "Mi Casa usa el micrófono solo cuando pulsas Hablar en una cámara.",
+          "NSLocalNetworkUsageDescription": "Mi Casa usa la red local para ver tus cámaras directamente cuando estás en casa."
         }
       },
       "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "15",
+          "date": "2026-12-24T23:52:27Z",
+          "localizedDescription": "Offer the app in Spanish, English and Dutch (2c44624)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-15/MiCasa.ipa",
+          "size": 22816448,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "14",
