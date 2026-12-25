@@ -2,8 +2,8 @@
   "name": "Open Client",
   "identifier": "org.opengrind.app.open-client-source",
   "sourceURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/source.json",
-  "news": [],
   "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
+  "news": [],
   "apps": [
     {
       "name": "Open Client",
@@ -19,6 +19,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "13000.105",
+          "date": "2026-12-25T14:17:27Z",
+          "localizedDescription": "fix: harden albums, phrases, chat, map, drive sync and the ios relay (custom-ios@86f5bdf)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-105/open-client.ipa",
+          "size": 16907699,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "13000.104",
@@ -98,15 +107,6 @@
           "localizedDescription": "Merge upstream/main into custom-ios (custom-ios@0d3400d)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-57/open-client.ipa",
           "size": 16945116,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "12000.54",
-          "date": "2026-12-14T23:01:11Z",
-          "localizedDescription": "feat(profile): reveal the previous screen and dismiss grid and profile details on a downward flick (custom-ios@8448f00)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-54/open-client.ipa",
-          "size": 16899556,
           "minOSVersion": "16.4"
         }
       ]
