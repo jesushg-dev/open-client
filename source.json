@@ -2,8 +2,8 @@
   "name": "Open Client",
   "identifier": "org.opengrind.app.open-client-source",
   "sourceURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/source.json",
-  "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
   "news": [],
+  "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
   "apps": [
     {
       "name": "Open Client",
@@ -118,7 +118,9 @@
       "localizedDescription": "Personal build.",
       "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/micasa-icon.png",
       "appPermissions": {
-        "entitlements": [],
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
         "privacy": {
           "NSBluetoothAlwaysUsageDescription": "Mi Casa usa Bluetooth para leer el estado de tu batería.",
           "NSPhotoLibraryAddUsageDescription": "Mi Casa guarda en tus fotos las imágenes y los videos que tomas de tus cámaras.",
@@ -127,6 +129,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "17",
+          "date": "2026-12-25T13:08:17Z",
+          "localizedDescription": "Let the widgets of the iPhone compile (cde260d)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-17/MiCasa.ipa",
+          "size": 23824425,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "15",
