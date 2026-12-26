@@ -2,8 +2,8 @@
   "name": "Open Client",
   "identifier": "org.opengrind.app.open-client-source",
   "sourceURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/source.json",
-  "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
   "news": [],
+  "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
   "apps": [
     {
       "name": "Open Client",
@@ -129,6 +129,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "18",
+          "date": "2026-12-26T04:29:29Z",
+          "localizedDescription": "Ask for every text in the three languages in the same change (c22a522)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-18/MiCasa.ipa",
+          "size": 23869416,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "17",
