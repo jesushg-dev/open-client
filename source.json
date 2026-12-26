@@ -21,6 +21,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "13000.106",
+          "date": "2026-12-26T04:28:42Z",
+          "localizedDescription": "fix: keep focus when selecting chats, load lifted photos at once and update e2e tests (custom-ios@b4dcadd)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-106/open-client.ipa",
+          "size": 16907580,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "13000.105",
           "date": "2026-12-25T14:17:27Z",
           "localizedDescription": "fix: harden albums, phrases, chat, map, drive sync and the ios relay (custom-ios@86f5bdf)",
@@ -98,15 +107,6 @@
           "localizedDescription": "feat(albums): group the albums of one person under a single card (custom-ios@0977ab1)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-58/open-client.ipa",
           "size": 16945757,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "13000.57",
-          "date": "2026-12-15T19:51:11Z",
-          "localizedDescription": "Merge upstream/main into custom-ios (custom-ios@0d3400d)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-57/open-client.ipa",
-          "size": 16945116,
           "minOSVersion": "16.4"
         }
       ]
