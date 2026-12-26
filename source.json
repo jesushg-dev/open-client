@@ -131,6 +131,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "20",
+          "date": "2026-12-26T16:03:53Z",
+          "localizedDescription": "Group the meter readings of the same day (1fa9364)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-20/MiCasa.ipa",
+          "size": 23898734,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "19",
           "date": "2026-12-26T13:16:48Z",
           "localizedDescription": "Keep the same meter readings on every device of the household (78755c7)",
