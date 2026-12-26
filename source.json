@@ -131,6 +131,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "19",
+          "date": "2026-12-26T13:16:48Z",
+          "localizedDescription": "Keep the same meter readings on every device of the household (78755c7)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-19/MiCasa.ipa",
+          "size": 23887104,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "18",
           "date": "2026-12-26T04:29:29Z",
           "localizedDescription": "Ask for every text in the three languages in the same change (c22a522)",
