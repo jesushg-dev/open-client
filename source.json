@@ -131,6 +131,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "21",
+          "date": "2026-12-26T20:33:21Z",
+          "localizedDescription": "Add the Solcast forecast, and make the panels tab a dashboard (7e0c506)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-21/MiCasa.ipa",
+          "size": 23974046,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "20",
           "date": "2026-12-26T16:03:53Z",
           "localizedDescription": "Group the meter readings of the same day (1fa9364)",
