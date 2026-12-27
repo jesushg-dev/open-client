@@ -131,6 +131,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "22",
+          "date": "2026-12-27T14:00:54Z",
+          "localizedDescription": "Use the devices of each room in the 3D house, and walk through it better (0d1c06c)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-22/MiCasa.ipa",
+          "size": 23802119,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "21",
           "date": "2026-12-26T20:33:21Z",
           "localizedDescription": "Add the Solcast forecast, and make the panels tab a dashboard (7e0c506)",
