@@ -131,6 +131,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "23",
+          "date": "2026-12-29T12:28:53Z",
+          "localizedDescription": "Learn the shade over the panels, and mark the transfer switch (129cad9)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-23/MiCasa.ipa",
+          "size": 23837285,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "22",
           "date": "2026-12-27T14:00:54Z",
           "localizedDescription": "Use the devices of each room in the 3D house, and walk through it better (0d1c06c)",
