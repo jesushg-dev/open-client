@@ -2,8 +2,8 @@
   "name": "Open Client",
   "identifier": "org.opengrind.app.open-client-source",
   "sourceURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/source.json",
-  "news": [],
   "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
+  "news": [],
   "apps": [
     {
       "name": "Open Client",
@@ -19,6 +19,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "13000.107",
+          "date": "2026-12-29T23:52:00Z",
+          "localizedDescription": "feat: update triangulation, favorites, map and location consent (custom-ios@45d0282)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-107/open-client.ipa",
+          "size": 16909573,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "13000.106",
@@ -98,15 +107,6 @@
           "localizedDescription": "feat(browse): show a favorite kept in Priority as one sparkle chip on grid cards (custom-ios@b07249e)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-59/open-client.ipa",
           "size": 16949117,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "13000.58",
-          "date": "2026-12-16T04:10:57Z",
-          "localizedDescription": "feat(albums): group the albums of one person under a single card (custom-ios@0977ab1)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-58/open-client.ipa",
-          "size": 16945757,
           "minOSVersion": "16.4"
         }
       ]
