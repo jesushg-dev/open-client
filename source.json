@@ -20,6 +20,15 @@
       },
       "versions": [
         {
+          "version": "0.1.14000",
+          "buildVersion": "14000.108",
+          "date": "2026-12-30T01:03:11Z",
+          "localizedDescription": "Merge upstream/main into custom-ios (custom-ios@9245c84)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-108/open-client.ipa",
+          "size": 16881858,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "13000.107",
           "date": "2026-12-29T23:52:00Z",
@@ -98,15 +107,6 @@
           "localizedDescription": "fix(chat): restore shared location previews with a fallback map (custom-ios@0ac3a0b)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-60/open-client.ipa",
           "size": 16949689,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "13000.59",
-          "date": "2026-12-16T04:54:49Z",
-          "localizedDescription": "feat(browse): show a favorite kept in Priority as one sparkle chip on grid cards (custom-ios@b07249e)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-59/open-client.ipa",
-          "size": 16949117,
           "minOSVersion": "16.4"
         }
       ]
