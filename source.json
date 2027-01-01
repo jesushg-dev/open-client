@@ -131,6 +131,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "26",
+          "date": "2027-01-01T14:40:41Z",
+          "localizedDescription": "Simplify meter reading entry and separate meter changes from routine readings (5e30f20)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-26/MiCasa.ipa",
+          "size": 23939007,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "25",
           "date": "2027-01-01T14:14:20Z",
           "localizedDescription": "Simplify meter reading entry and separate meter changes from routine readings (5e30f20)",
@@ -208,15 +217,6 @@
           "localizedDescription": "Let the widgets of the iPhone compile (cde260d)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-17/MiCasa.ipa",
           "size": 23824425,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "15",
-          "date": "2026-12-24T23:52:27Z",
-          "localizedDescription": "Offer the app in Spanish, English and Dutch (2c44624)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-15/MiCasa.ipa",
-          "size": 22816448,
           "minOSVersion": "15.0"
         }
       ]
