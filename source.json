@@ -131,6 +131,15 @@
       "versions": [
         {
           "version": "0.1.0",
+          "buildVersion": "25",
+          "date": "2027-01-01T14:14:20Z",
+          "localizedDescription": "Simplify meter reading entry and separate meter changes from routine readings (5e30f20)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-25/MiCasa.ipa",
+          "size": 23939004,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.0",
           "buildVersion": "24",
           "date": "2027-01-01T03:15:48Z",
           "localizedDescription": "Keep Solcast history and show daily battery coverage by week and month (bf8fccd)",
@@ -208,15 +217,6 @@
           "localizedDescription": "Offer the app in Spanish, English and Dutch (2c44624)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-15/MiCasa.ipa",
           "size": 22816448,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "14",
-          "date": "2026-12-24T13:22:58Z",
-          "localizedDescription": "Rework the devices and share the appliances with the household (e382f71)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/micasa-14/MiCasa.ipa",
-          "size": 16031519,
           "minOSVersion": "15.0"
         }
       ]
