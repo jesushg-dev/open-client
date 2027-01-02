@@ -21,6 +21,15 @@
       "versions": [
         {
           "version": "0.1.14000",
+          "buildVersion": "14000.112",
+          "date": "2027-01-02T03:47:09Z",
+          "localizedDescription": "feat(accounts): switch accounts from a sheet when holding the profile tab (custom-ios@ab12e8e)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-112/open-client.ipa",
+          "size": 17038781,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.14000",
           "buildVersion": "14000.111",
           "date": "2027-01-02T03:13:19Z",
           "localizedDescription": "feat(media): add optional Taken on Grindr toggle on photo uploads (custom-ios@60d526d)",
@@ -98,15 +107,6 @@
           "localizedDescription": "feat(chat): support temporary location move to message distant profiles (custom-ios@b672d6b)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-62/open-client.ipa",
           "size": 16947936,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "13000.61",
-          "date": "2026-12-16T05:20:29Z",
-          "localizedDescription": "fix(chat): share Priority and Set Aside labels set before syncing existed (custom-ios@e9cfeb0)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-61/open-client.ipa",
-          "size": 16949910,
           "minOSVersion": "16.4"
         }
       ]
