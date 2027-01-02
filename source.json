@@ -2,8 +2,8 @@
   "name": "Open Client",
   "identifier": "org.opengrind.app.open-client-source",
   "sourceURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/source.json",
-  "news": [],
   "iconURL": "https://raw.githubusercontent.com/jesushg-dev/open-client/HEAD/icon.png",
+  "news": [],
   "apps": [
     {
       "name": "Open Client",
@@ -19,6 +19,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.14000",
+          "buildVersion": "14000.111",
+          "date": "2027-01-02T03:13:19Z",
+          "localizedDescription": "feat(media): add optional Taken on Grindr toggle on photo uploads (custom-ios@60d526d)",
+          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-111/open-client.ipa",
+          "size": 17038755,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "0.1.14000",
           "buildVersion": "14000.108",
@@ -98,15 +107,6 @@
           "localizedDescription": "fix(chat): share Priority and Set Aside labels set before syncing existed (custom-ios@e9cfeb0)",
           "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-61/open-client.ipa",
           "size": 16949910,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "13000.60",
-          "date": "2026-12-16T05:11:05Z",
-          "localizedDescription": "fix(chat): restore shared location previews with a fallback map (custom-ios@0ac3a0b)",
-          "downloadURL": "https://github.com/jesushg-dev/open-client/releases/download/build-60/open-client.ipa",
-          "size": 16949689,
           "minOSVersion": "16.4"
         }
       ]
